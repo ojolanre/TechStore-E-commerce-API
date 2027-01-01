@@ -2,6 +2,8 @@
 
 A robust backend E-commerce REST API built with **Node.js**, **Express**, **Sequelize ORM**, and **MySQL**. It features complete user authentication and authorization (customer & admin roles), product and category management, shopping cart functionality, and order checkout processing.
 
+🌐 **Live Web App**: [https://techstore-ecommerce-4gbb.onrender.com/index.html](https://techstore-ecommerce-4gbb.onrender.com/index.html)
+
 ---
 
 ## 🚀 Project Overview & Features
